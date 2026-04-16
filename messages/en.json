@@ -1,0 +1,89 @@
+{
+    "login": "Login to account",
+    "menu": "Menu",
+    "news": "News",
+    "booking": "Booking",
+    "about": "About us",
+    "contact": "Contacts",
+    "hero": {
+        "title": "Delicious food is waiting for you!",
+        "viewMenu": "View menu"
+    },
+    "popular": {
+        "title": "Popular dishes"
+    },
+    "bookingForm": {
+        "title": "Book a table",
+        "email": "Your email",
+        "people": "How many people?",
+        "peopleCount": "{count} person",
+        "peopleCount8": "8+ people",
+        "date": "Select date",
+        "time": "Select time",
+        "selectTable": "Select table",
+        "selectOnMap": "Select on map",
+        "button": "Book now",
+        "table": "Table"
+    },
+    "opportunity": {
+        "title": "Why choose us?",
+        "features": {
+            "quality": {
+                "title": "Quality products",
+                "description": "We use only fresh and high-quality ingredients"
+            },
+            "delivery": {
+                "title": "Fast delivery",
+                "description": "Your order will be delivered within 30 minutes"
+            },
+            "recipes": {
+                "title": "Delicious recipes",
+                "description": "Unique recipes from our chefs"
+            },
+            "atmosphere": {
+                "title": "Cozy atmosphere",
+                "description": "You will feel at home"
+            },
+            "chefs": {
+                "title": "Experienced chefs",
+                "description": "Chefs with over 10 years of experience"
+            },
+            "service": {
+                "title": "Excellent service",
+                "description": "We pay attention to every customer"
+            }
+        }
+    },
+    "newsgallery": {
+        "title": "News / Gallery",
+        "viewAll": "View menu"
+    },
+    "footer": {
+        "services": {
+            "title": "Our Services",
+            "prices": "Prices",
+            "tracking": "Order Tracking",
+            "reportError": "Report an Issue",
+            "terms": "Terms of Service"
+        },
+        "company": {
+            "title": "Our Company",
+            "reports": "Reports",
+            "contact": "Contact Us",
+            "management": "Management"
+        },
+        "address": {
+            "title": "Address",
+            "full": "Uzbekistan, Tashkent, Street, 24",
+            "phone": "+99894848844848",
+            "email": "info@bmgsoft.com"
+        }
+    },
+    "menupage": {
+        "title": "Menu",
+        "breadcrumb": {
+            "home": "Home",
+            "menu": "Menu"
+        }
+    }
+}

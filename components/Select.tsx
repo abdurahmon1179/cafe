@@ -2,16 +2,19 @@ type SelectProps = {
     options: { value: string; label: string }[];
     placeholder?: string;
     extraClass?: string;
+    name?:string;
 };
 
 function Select({
     options,
     placeholder = "Tanlang...",
     extraClass = "",
+    name = "",
 }: SelectProps) {
     return (
         <div className={`relative w-full ${extraClass}`}>
             <select
+                name={name}
                 defaultValue=""
                 className="w-full bg-transparent outline-none border-b border-black text-black pb-1 cursor-pointer appearance-none"
             >

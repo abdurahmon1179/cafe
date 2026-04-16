@@ -1,7 +1,10 @@
 import Image from "next/image";
-import FooterColumn from '../components/FooterMenu'
+import FooterColumn from '../components/FooterMenu';
+import { getTranslations } from 'next-intl/server';
 
-function Footer() {
+async function Footer() {
+  const t = await getTranslations('footer');
+
   return (
     <div className='footer pt-19 pb-17.75'>
       <div className='containers flex justify-between'>
@@ -14,29 +17,32 @@ function Footer() {
             <Image src="/instagram.svg" alt="" width={19} height={19} />
           </span>
         </div>
+
         <FooterColumn
-          title="Наши услуги"
+          title={t('services.title')}
           items={[
-            "Цены",
-            "Отслеживание",
-            "Cообщить об ошибке",
-            "Условия услуг"
+            t('services.prices'),
+            t('services.tracking'),
+            t('services.reportError'),
+            t('services.terms'),
           ]}
         />
+
         <FooterColumn
-          title="Наша компания"
+          title={t('company.title')}
           items={[
-            "Отчетность",
-            "Cвяжитесь с нами",
-            "Управление"
+            t('company.reports'),
+            t('company.contact'),
+            t('company.management'),
           ]}
         />
+
         <FooterColumn
-          title="Адрес"
+          title={t('address.title')}
           items={[
-            "Узбекистан, Ташкент Улица, 24",
-            "+99894848844848",
-            "info@bmgsoft.com"
+            t('address.full'),
+            t('address.phone'),
+            t('address.email'),
           ]}
         />
       </div>
@@ -44,4 +50,4 @@ function Footer() {
   )
 }
 
-export default Footer
+export default Footer;

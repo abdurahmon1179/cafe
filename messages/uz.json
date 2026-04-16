@@ -1,0 +1,89 @@
+{
+    "login": "Akkauntga kirish",
+    "menu": "Menyu",
+    "news": "Yangiliklar",
+    "booking": "Bron qilish",
+    "about": "Biz haqimizda",
+    "contact": "Kontaktlar",
+    "hero": {
+        "title": "Mazali taom sizni kutmoqda!",
+        "viewMenu": "Menyuni ko‘rish"
+    },
+    "popular": {
+        "title": "Ommabop taomlar"
+    },
+    "bookingForm": {
+        "title": "Stolni bron qilish",
+        "email": "Sizning emailingiz",
+        "people": "Nechta odam?",
+        "peopleCount": "{count} kishi",
+        "peopleCount8": "8+ kishi",
+        "date": "Sana tanlang",
+        "time": "Vaqt tanlang",
+        "selectTable": "Stolni tanlang",
+        "selectOnMap": "Xaritadan joy tanlash",
+        "button": "Bron qilish",
+        "table": "Stol"
+    },
+    "opportunity": {
+        "title": "Nega aynan biz?",
+        "features": {
+            "quality": {
+                "title": "Sifatli mahsulotlar",
+                "description": "Biz faqat eng yangi va sifatli ingredientlardan foydalanamiz"
+            },
+            "delivery": {
+                "title": "Tez yetkazib berish",
+                "description": "Buyurtmangiz 30 daqiqa ichida yetkaziladi"
+            },
+            "recipes": {
+                "title": "Mazali retseptlar",
+                "description": "Oshpazlarimizning maxsus va noyob retseptlari"
+            },
+            "atmosphere": {
+                "title": "Qulay muhit",
+                "description": "Siz o‘zingizni uyda his qilasiz"
+            },
+            "chefs": {
+                "title": "Tajribali oshpazlar",
+                "description": "10 yildan ortiq tajribaga ega mutaxassislar"
+            },
+            "service": {
+                "title": "Yuqori darajadagi xizmat",
+                "description": "Biz har bir mijozga alohida e'tibor qaratamiz"
+            }
+        }
+    },
+    "newsgallery": {
+        "title": "Yangiliklar / Galereya",
+        "viewAll": "Menyuni ko‘rish"
+    },
+    "footer": {
+        "services": {
+            "title": "Bizning xizmatlar",
+            "prices": "Narxlar",
+            "tracking": "Buyurtmani kuzatish",
+            "reportError": "Xato haqida xabar berish",
+            "terms": "Xizmat shartlari"
+        },
+        "company": {
+            "title": "Bizning kompaniya",
+            "reports": "Hisobotlar",
+            "contact": "Biz bilan bog‘lanish",
+            "management": "Boshqaruv"
+        },
+        "address": {
+            "title": "Manzil",
+            "full": "O‘zbekiston, Toshkent, Ko‘cha, 24",
+            "phone": "+99894848844848",
+            "email": "info@bmgsoft.com"
+        }
+    },
+    "menupage": {
+        "title": "Menyu",
+        "breadcrumb": {
+            "home": "Bosh sahifa",
+            "menu": "Menyu"
+        }
+    }
+}

@@ -7,6 +7,7 @@ type ButtonWithIconProps = {
     className?: string;
     iconWidth?: number;
     iconHeight?: number;
+    onClick?: () => void; // ✅ qo‘shildi
 };
 
 function ButtonWithIcon({
@@ -16,10 +17,12 @@ function ButtonWithIcon({
     className = "",
     iconWidth = 10,
     iconHeight = 10,
+    onClick, // ✅ qabul qilindi
 }: ButtonWithIconProps) {
     return (
         <button
-            className={`bg-black text-white rounded-[5px] py-1 px-3 flex items-center gap-2 cursor-pointer ${className}`}
+            onClick={onClick} // ✅ ishlaydi
+            className={`bg-black text-white rounded-[5px] py-1 px-3 flex items-center gap-2 cursor-pointer transition-all duration-300 hover:bg-gray-800 hover:scale-[1.03] active:scale-95 ${className}`}
         >
             {iconPosition === "left" && icon && (
                 <Image
